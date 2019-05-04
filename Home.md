@@ -1,4 +1,4 @@
 Welcome to the beacon wiki!
 
-* [What is it?](What-is-it)
+From here you can find out [what this project is](What-is-it) and [how to develop for it](Developing).
 
